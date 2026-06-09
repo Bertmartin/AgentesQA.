@@ -1,0 +1,8 @@
+name: Prueba en la nube
+on: [workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ejecutar agente remoto
+        run: echo "Agente en la nube ejecutando pruebas automáticas..."
